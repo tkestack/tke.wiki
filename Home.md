@@ -15,6 +15,7 @@ Welcome to the TKEStack wiki!
 
 [[release-1.5]]
 
+[[release-1.6]]
 
 ## RoadMap:
 
